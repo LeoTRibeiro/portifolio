@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leonardo — Projetos</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="page" data-page="projetos">
+<header id="main-header">
+  <nav class="nav-links" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-link active" data-i18n="home">Início</a>
+    <a href="sobre.html" class="nav-link" data-i18n="about">Sobre Mim</a>
+    <a href="projetos.html" class="nav-link" data-i18n="projects">Projetos</a>
+    <a href="contato.html" class="nav-link" data-i18n="contact">Contato</a>
+  </nav>
+
+  <div class="actions" aria-hidden="false">
+    <button id="lang-toggle" class="btn-lang" aria-label="Trocar idioma">🇧🇷</button>
+
+    <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">
+      <i class="sun">☀️</i>
+      <i class="moon">🌙</i>
+    </button>
+  </div>
+</header>
+
+
+  <main class="projects-section">
+    <h1 class="projects-title" data-i18n="projects_title">Meus Projetos</h1>
+    <div class="projects-grid">
+      <div class="project-card" id="proj1"><h2>Projeto 1</h2></div>
+      <div class="project-card" id="proj2"><h2>Projeto 2</h2></div>
+      <div class="project-card" id="proj3"><h2>Projeto 3</h2></div>
+      <div class="project-card" id="proj4"><h2>Projeto 4</h2></div>
+    </div>
+  </main>
+
+  <div id="cursor-trail"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

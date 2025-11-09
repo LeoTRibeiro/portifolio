@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Leonardo — Contato</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contato">
+  <!-- HEADER (id main-header) -->
+  <header id="main-header">
+    <nav class="nav-links" role="navigation" aria-label="Main navigation">
+      <a href="index.html" data-i18n="home" class="nav-link">Início</a>
+      <a href="sobre.html" data-i18n="about" class="nav-link">Sobre Mim</a>
+      <a href="projetos.html" data-i18n="projects" class="nav-link">Projetos</a>
+      <a href="contato.html" data-i18n="contact" class="nav-link">Contato</a>
+    </nav>
+
+    <div class="actions" aria-hidden="false">
+      <button id="lang-toggle" aria-label="Trocar idioma">🇧🇷</button>
+      <button id="theme-toggle" aria-label="Alternar tema">
+        <i class="sun">☀️</i><i class="moon">🌙</i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN / CONTACT -->
+  <main>
+    <section class="contact-section">
+      <div class="contact-card">
+        <h2 data-i18n="contact_title">Entre em Contato</h2>
+
+        <!-- Form: ids/name são usados pelo script.js -->
+        <form id="contact-form" class="contact-form">
+          <div class="row">
+            <input type="text" name="name" id="name" placeholder="Seu nome" required data-i18n-placeholder="name_placeholder">
+            <input type="email" name="email" id="email" placeholder="Seu e-mail" required data-i18n-placeholder="email_placeholder">
+          </div>
+
+          <div class="row">
+            <textarea name="message" id="message" rows="5" placeholder="Sua mensagem" required data-i18n-placeholder="msg_placeholder"></textarea>
+          </div>
+
+          <div class="row actions-row">
+            <button type="submit" class="btn-send" data-i18n="send_btn">Enviar via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- cursor elements will be created by script.js if missing -->
+  <script src="script.js"></script>
+</body>
+</html>
