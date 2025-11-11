@@ -371,6 +371,10 @@ body.light #theme-toggle i.moon{ opacity:1; transform: translateY(0) rotate(0deg
   font-weight: 600;
 }
 
+#proj1{
+  text-decoration: none;
+}
+
 /* Reduz o espaçamento vertical geral */
 @media (max-width: 768px) {
   .projects-section {

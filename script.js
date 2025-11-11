@@ -184,7 +184,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const name = (contactForm.querySelector('[name="name"]')||{value:''}).value.trim();
       const email = (contactForm.querySelector('[name="email"]')||{value:''}).value.trim();
       const message = (contactForm.querySelector('[name="message"]')||{value:''}).value.trim();
-      const phone = '5599999999999'; // substitua pelo seu número (formato internacional)
+      const phone = '5531995589556'; // substitua pelo seu número (formato internacional)
       const text = encodeURIComponent(`Olá, meu nome é ${name}\nEmail: ${email}\n\n${message}`);
       const url = `https://api.whatsapp.com/send?phone=${phone}&text=${text}`;
       window.open(url, '_blank');
